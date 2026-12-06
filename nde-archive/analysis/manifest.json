@@ -39543,6 +39543,14 @@
   "https://www.oberf.org/dennis_j_others_21044.htm": {
    "site": "oberf",
    "seen": "2026-11-29"
+  },
+  "https://www.adcrf.org/adam_adcs_33016.htm": {
+   "site": "adcrf",
+   "seen": "2026-12-06"
+  },
+  "https://www.adcrf.org/samuel_m_adcs_33015.htm": {
+   "site": "adcrf",
+   "seen": "2026-12-06"
   }
  },
  "history": [
@@ -40175,6 +40183,11 @@
    "date": "2026-12-05",
    "total": 9882,
    "new": 0
+  },
+  {
+   "date": "2026-12-06",
+   "total": 9884,
+   "new": 2
   }
  ]
 }
