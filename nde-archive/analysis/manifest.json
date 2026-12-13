@@ -39551,6 +39551,14 @@
   "https://www.adcrf.org/samuel_m_adcs_33015.htm": {
    "site": "adcrf",
    "seen": "2026-12-06"
+  },
+  "https://www.oberf.org/marlene_r_obe_21047.htm": {
+   "site": "oberf",
+   "seen": "2026-12-13"
+  },
+  "https://www.oberf.org/marwa_e_sde_21048.htm": {
+   "site": "oberf",
+   "seen": "2026-12-13"
   }
  },
  "history": [
@@ -40218,6 +40226,11 @@
    "date": "2026-12-12",
    "total": 9884,
    "new": 0
+  },
+  {
+   "date": "2026-12-13",
+   "total": 9886,
+   "new": 2
   }
  ]
 }
