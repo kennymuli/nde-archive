@@ -39559,6 +39559,14 @@
   "https://www.oberf.org/marwa_e_sde_21048.htm": {
    "site": "oberf",
    "seen": "2026-12-13"
+  },
+  "https://www.adcrf.org/ellen_i_adcs_33018.htm": {
+   "site": "adcrf",
+   "seen": "2026-12-21"
+  },
+  "https://www.adcrf.org/gillian_l_adc_33017.htm": {
+   "site": "adcrf",
+   "seen": "2026-12-21"
   }
  },
  "history": [
@@ -40266,6 +40274,11 @@
    "date": "2026-12-20",
    "total": 9886,
    "new": 0
+  },
+  {
+   "date": "2026-12-21",
+   "total": 9888,
+   "new": 2
   }
  ]
 }
